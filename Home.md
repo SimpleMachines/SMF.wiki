@@ -1,1 +1,1 @@
-Welcome to the playpen wiki!
+Welcome to the SMF 2.1 wiki!
