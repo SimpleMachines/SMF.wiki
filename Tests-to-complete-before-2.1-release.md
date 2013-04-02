@@ -1,5 +1,6 @@
 This page is a list of tests that need to be completed before 2.1 release. Eventually we hope to make them automated.
 
+* Install on xx Version of PHP
 * Install on MySQL
 * Install on Postgres
 * Install on SQLite
