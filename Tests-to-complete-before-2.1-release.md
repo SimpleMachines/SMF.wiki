@@ -48,3 +48,5 @@ This page is a list of tests that need to be completed before 2.1 release. Event
 * Add a label
 * Add a PM to a label
 * Change your PM settings
+* Install Compatible Mod
+* Remove Modification
